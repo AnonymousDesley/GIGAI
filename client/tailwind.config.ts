@@ -19,8 +19,8 @@ const config = {
         },
         extend: {
             colors: {
-                "brand-discord": "#404eed",
-                "brand-discord-dark": "#313338",
+                "brand-discord": "#207b73",
+                "brand-discord-dark": "#185e57",
                 border: "hsl(var(--border))",
                 input: "hsl(var(--input))",
                 ring: "hsl(var(--ring))",
@@ -54,6 +54,11 @@ const config = {
                     DEFAULT: "hsl(var(--card))",
                     foreground: "hsl(var(--card-foreground))",
                 },
+            },
+            fontFamily: {
+                sans: ["var(--font-inter)", "sans-serif"],
+                mono: ["var(--font-jetbrains-mono)", "monospace"],
+                "tt-runs": ["var(--font-tt-runs)", "sans-serif"],
             },
             borderRadius: {
                 lg: "var(--radius)",
